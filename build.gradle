@@ -39,6 +39,8 @@ bootJar {
 dependencies {
     // 프로젝트 개발에 필요한 의존성을 선언 하는 곳
     implementation('org.springframework.boot:spring-boot-starter-web')
+    //Mustache
+    implementation('org.springframework.boot:spring-boot-starter-mustache')
     //JPA
     implementation('org.springframework.boot:spring-boot-starter-data-jpa')
     runtimeOnly('com.h2database:h2')
